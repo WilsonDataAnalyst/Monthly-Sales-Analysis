@@ -1,0 +1,61 @@
+ProductID,ProductName,Category,SubCategory,BasePrice
+1,Phones Product 1,Electronics,Phones,583
+2,Chairs Product 2,Furniture,Chairs,305
+3,Audio Product 3,Electronics,Audio,1136
+4,Audio Product 4,Electronics,Audio,884
+5,Phones Product 5,Electronics,Phones,211
+6,Chairs Product 6,Furniture,Chairs,1054
+7,Audio Product 7,Electronics,Audio,427
+8,Laptops Product 8,Technology,Laptops,939
+9,Paper Product 9,Office Supplies,Paper,346
+10,Monitors Product 10,Technology,Monitors,589
+11,Chairs Product 11,Furniture,Chairs,709
+12,Phones Product 12,Electronics,Phones,798
+13,Accessories Product 13,Electronics,Accessories,724
+14,Paper Product 14,Office Supplies,Paper,960
+15,Accessories Product 15,Electronics,Accessories,181
+16,Pens Product 16,Office Supplies,Pens,760
+17,Storage Product 17,Furniture,Storage,162
+18,Audio Product 18,Electronics,Audio,486
+19,Paper Product 19,Office Supplies,Paper,496
+20,Accessories Product 20,Electronics,Accessories,589
+21,Printers Product 21,Technology,Printers,767
+22,Tables Product 22,Furniture,Tables,747
+23,Storage Product 23,Furniture,Storage,566
+24,Audio Product 24,Electronics,Audio,370
+25,Chairs Product 25,Furniture,Chairs,966
+26,Monitors Product 26,Technology,Monitors,1160
+27,Storage Product 27,Furniture,Storage,684
+28,Phones Product 28,Electronics,Phones,85
+29,Binders Product 29,Office Supplies,Binders,568
+30,Phones Product 30,Electronics,Phones,1181
+31,Paper Product 31,Office Supplies,Paper,1042
+32,Printers Product 32,Technology,Printers,959
+33,Tables Product 33,Furniture,Tables,305
+34,Storage Product 34,Furniture,Storage,1169
+35,Pens Product 35,Office Supplies,Pens,897
+36,Monitors Product 36,Technology,Monitors,469
+37,Storage Product 37,Furniture,Storage,1030
+38,Phones Product 38,Electronics,Phones,244
+39,Storage Product 39,Furniture,Storage,347
+40,Printers Product 40,Technology,Printers,150
+41,Monitors Product 41,Technology,Monitors,978
+42,Pens Product 42,Office Supplies,Pens,43
+43,Audio Product 43,Electronics,Audio,1119
+44,Pens Product 44,Office Supplies,Pens,716
+45,Accessories Product 45,Electronics,Accessories,910
+46,Tables Product 46,Furniture,Tables,26
+47,Pens Product 47,Office Supplies,Pens,385
+48,Audio Product 48,Electronics,Audio,631
+49,Chairs Product 49,Furniture,Chairs,785
+50,Storage Product 50,Furniture,Storage,1106
+51,Audio Product 51,Electronics,Audio,683
+52,Laptops Product 52,Technology,Laptops,249
+53,Binders Product 53,Office Supplies,Binders,510
+54,Phones Product 54,Electronics,Phones,1181
+55,Phones Product 55,Electronics,Phones,1015
+56,Audio Product 56,Electronics,Audio,277
+57,Storage Product 57,Furniture,Storage,993
+58,Tables Product 58,Furniture,Tables,1100
+59,Laptops Product 59,Technology,Laptops,1124
+60,Storage Product 60,Furniture,Storage,658
